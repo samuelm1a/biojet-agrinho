@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#dff1d8"/>
+  <rect y="390" width="900" height="210" fill="#6aa84f"/>
+  <path d="M0 430 C180 380 320 470 500 420 C650 380 760 390 900 350 V600 H0 Z" fill="#3f7f3a"/>
+  <circle cx="730" cy="120" r="70" fill="#ffd966"/>
+  <rect x="300" y="270" width="260" height="90" rx="20" fill="#2f6b3f"/>
+  <circle cx="350" cy="380" r="38" fill="#1f2a1f"/>
+  <circle cx="510" cy="380" r="38" fill="#1f2a1f"/>
+  <rect x="370" y="220" width="120" height="60" rx="14" fill="#ffffff"/>
+  <path d="M300 310 L180 270" stroke="#2f6b3f" stroke-width="14" stroke-linecap="round"/>
+  <path d="M560 310 L700 260" stroke="#2f6b3f" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="170" cy="268" r="10" fill="#7ecb82"/>
+  <circle cx="715" cy="255" r="10" fill="#7ecb82"/>
+  <text x="450" y="155" text-anchor="middle" font-size="52" font-family="Arial" fill="#2f6b3f" font-weight="bold">BIOJET</text>
+  <text x="450" y="205" text-anchor="middle" font-size="26" font-family="Arial" fill="#1f2a1f">Tecnologia e sustentabilidade no campo</text>
+</svg>
